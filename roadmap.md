@@ -21,9 +21,10 @@ Previous school-forms app: to be removed (user asked to delete everything) — r
 - [x] Viewer code (data col "رقم مستكشف"): read/print only; undo year-archive button; animated institution name
 - [x] Send report / letter image by email (sender from data "بريد الارسال") or WhatsApp (data "رقم وتس اب") from every page
 - [x] Login page: feature list under sign-in button; institution name blinks in place (no marquee)
-- [ ] School directory (tell sheet: school, principal, mobile/landline, region): search button on incoming page by school or principal name showing full details
-- [ ] School health follow-ups: original Drive injury-referral template on one page, student search, calculated age, school/unit metadata, manual required fields, Drive archive and monthly filter; write referral reasons to student sheet
-- [ ] Post-login welcome page: school directory, incoming/outgoing, reports, health referral; move directory/health launchers there; add nedal.Health branding
-- [ ] Live student-name dropdown with ID/birth date; monthly injuries page with month/year, referral reasons and archived copies
-- [ ] Health print refinements: RTL text, header alignment, eagle image from Drive, bold rule and opposite-edge date/provider signature
-- [ ] Health corrections: blank manual reasons; required editable referring authority; delete archive and export Word; preserve original RTL layout, centered eagle and header rule
+- [x] School directory from tell: search by school/principal with full details, now launched from welcome.
+- [-] School health follow-ups: original Drive injury-referral template on one page, student search, calculated age, school/unit metadata, manual required fields, Drive archive and monthly filter; write referral reasons to student sheet — superseded by removal of health entry points; no further health changes requested.
+- [-] Post-login welcome page: school directory, incoming/outgoing, reports, health referral; move directory/health launchers there; add nedal.Health branding — superseded by removal of health entry points; no further health changes requested.
+- [-] Live student-name dropdown with ID/birth date; monthly injuries page with month/year, referral reasons and archived copies — superseded by removal of health entry points; no further health changes requested.
+- [-] Health print refinements: RTL text, header alignment, eagle image from Drive, bold rule and opposite-edge date/provider signature — superseded by removal of health entry points; no further health changes requested.
+- [-] Health corrections: blank manual reasons; required editable referring authority; delete archive and export Word; preserve original RTL layout, centered eagle and header rule — superseded by removal of health entry points; no further health changes requested.
+- [x] Latest welcome revision: remove health branding/launchers and show last outgoing serial and incoming count. Earlier unfinished health enhancements are superseded; preserve existing records.

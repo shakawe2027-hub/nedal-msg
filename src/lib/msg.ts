@@ -69,6 +69,9 @@ export function buildRows<K extends Kind>(kind: K, book: Book<RecOf<K>>): (strin
 }
 
 export const nextSerial = (rows: { serial: number }[]) => rows.reduce((m, r) => Math.max(m, r.serial), 0) + 1;
+export function correspondenceSummary(incoming: { serial: number }[], outgoing: { serial: number }[]) {
+  return { incomingCount: incoming.length, lastOutgoing: outgoing.length ? outgoing.reduce((max, r) => Math.max(max, r.serial), 0) : "—" };
+}
 
 /** Moves active rows into a new archive (newest archive first) so serials restart at 1. */
 export function archiveBook<T>(book: Book<T>, label: string): Book<T> {

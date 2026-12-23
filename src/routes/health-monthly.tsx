@@ -11,7 +11,7 @@ import { getHealthData, getHealthDocument } from "@/lib/msg.functions";
 import { displayDate, matchArabic } from "@/lib/health";
 import type { Session } from "@/lib/session";
 export const Route = createFileRoute("/health-monthly")({
-  head: () => ({ meta: [{ title: "رصد الإصابات الشهرية — nedal.Health" }, { name: "description", content: "أرشيف تحويلات الطلاب الصحية حسب الشهر والسنة وسبب التحويل." }, { property: "og:title", content: "رصد الإصابات الشهرية — nedal.Health" }, { property: "og:description", content: "متابعة التقارير الصحية المؤرشفة وأسباب التحويل الشهرية." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }),
+  head: () => ({ meta: [{ title: "رصد الإصابات الشهرية — nedal.MSG" }, { name: "description", content: "أرشيف تحويلات الطلاب الصحية حسب الشهر والسنة وسبب التحويل." }, { property: "og:title", content: "رصد الإصابات الشهرية — nedal.MSG" }, { property: "og:description", content: "متابعة التقارير الصحية المؤرشفة وأسباب التحويل الشهرية." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }),
   component: () => <Shell>{s => <Monthly session={s} />}</Shell>,
 });
 function Monthly({ session }: { session: Session }) {
